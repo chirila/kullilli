@@ -4,7 +4,7 @@ Short lessons made from the *Kullilli Sketch Grammar* (v1, 2023; the PDF is in
 `KullilliDictionary/data/`). Each lesson is one idea: a short explanation, a few examples, and
 review questions with answers. The lessons page is `docs/lessons/` (on the site: `/lessons/`); it lets
 readers save lessons for later (kept in their own browser, under `Kullilli.lessons`, so the
-dictionary's backup on the My lists page includes it).
+dictionary's backup on the My lists page includes it). The original lessons were written by Claire, Juhyae Irene and colleagues. We used a firewalled AI to split our original files into much shorter lessons, which we then reviewed (and rewrote).
 
 Rebuild after editing:
 

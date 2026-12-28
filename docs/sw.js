@@ -4,8 +4,8 @@
    The list below is written by build/build_lift.py: don't edit it by hand. */
 'use strict';
 // <assets>
-const VERSION = '83ade0ab3b';
-const UPDATED = '2026-11-08';
+const VERSION = 'c583d144d9';
+const UPDATED = '2026-12-11';
 const ASSETS = [
  "./",
  "manifest.webmanifest",
@@ -21,6 +21,7 @@ const ASSETS = [
  "games/memory.css?v=3614d08d",
  "games/odd.css?v=63149542",
  "games/same.css?v=74feeec9",
+ "games/say.css?v=9825890d",
  "games/sort.css?v=082132d3",
  "games/unscramble.css?v=dfb878ef",
  "games/wordsearch.css?v=94767a94",
@@ -32,7 +33,7 @@ const ASSETS = [
  "data/dictionary.js?v=bbe08d02",
  "search.js?v=7fc450b3",
  "render.js?v=78dbbc05",
- "games/core.js?v=b3482ac1",
+ "games/core.js?v=b9950b9e",
  "games/circle.js?v=6df7b98c",
  "games/daily.js?v=6bc87705",
  "games/flashcards.js?v=a8e2e2ef",
@@ -43,6 +44,7 @@ const ASSETS = [
  "games/memory.js?v=e519f82d",
  "games/odd.js?v=a835c50e",
  "games/same.js?v=74f6b011",
+ "games/say.js?v=3257396c",
  "games/sort.js?v=23651f6b",
  "games/spell.js?v=75562ba2",
  "games/unscramble.js?v=769897e6",

@@ -188,7 +188,7 @@ are in `core.js` and `games.css`: the word picker, topics, the settings bar, the
 and keyboard, and tricky words. The build writes the links to every file in `docs/games/` into `index.html`,
 so **to remove a game, delete its files and rebuild**; to add one, add its files (it calls
 `DictGames.register({ id, group, order, title, desc, run })`) and rebuild. `group` puts it in a section of the
-Learn page: Every day, Words and meanings, Listening, Spelling.
+Learn page: Every day, Words and meanings, Listening, Speaking, Spelling.
 
 All games work with a mouse, a keyboard, a touch screen or a screen reader:
 
@@ -255,6 +255,19 @@ All games work with a mouse, a keyboard, a touch screen or a screen reader:
   never two spellings of one word). Practise one kind of difference: vowels; b/p, d/t, g/k…; r/rr; d/rd, n/rn…;
   d/dh, n/nh…; d/dy, n/ny… Afterwards both words are shown, with the letters that differ, and can be replayed.
   This assumes the recordings make these contrasts consistently.
+
+**Speaking**
+- **Say it** (`say`): pronunciation practice. For each word: 1 *Listen* (the dictionary recording), 2 *Say it*
+  (Record / Stop, with the browser's microphone; stops by itself after 10 seconds), 3 *Compare*: Dictionary, You,
+  or Both (the dictionary recording, a half-second pause, then the reader's). With "Play sounds automatically" on,
+  the word plays when it comes up and Both plays as soon as recording stops. Words: *Random words* (10 from all
+  words with recordings, or one topic; no affixes, variants or sub-entries), *My study list* (10 of its words with
+  recordings), or *Words I choose*: a search box (the site's own search, English or Kullilli; only words with
+  recordings listed) to collect words, kept as `g.saywords`, practised in the order chosen. Settings `g.saysrc`,
+  `g.saytopic`. **Recordings never leave the browser**: they are held in memory only, thrown away when the next word
+  comes up or the reader leaves the page, and the microphone is switched on only while recording. Recording needs
+  https (or localhost) and a browser with MediaRecorder; without it the page says so and the rest still works.
+  Finishing a round marks the words as practised; nothing goes on the tricky list (there is no right or wrong).
 
 **Spelling** (these use the alphabet in `KullilliDictionary/data/lexicon/settings.json`; ng, dh, rr … are one letter)
 - **Unscramble** (`unscramble`): tap shuffled letter tiles into order; clue is the meaning or the recording.

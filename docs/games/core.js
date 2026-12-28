@@ -271,7 +271,7 @@ window.DictGames = (() => {
 
   // ---- registry and the Learn page --------------------------------------------------------
   const GAMES = [];
-  const SECTIONS = ['Every day', 'Words and meanings', 'Listening', 'Spelling'];   // a game's `group` puts it in one of these
+  const SECTIONS = ['Every day', 'Words and meanings', 'Listening', 'Speaking', 'Spelling'];   // a game's `group` puts it in one of these
   function register(game) { GAMES.push(game); GAMES.sort((a, b) => a.order - b.order); }
   const available = () => GAMES.filter(g => g.needs !== 'keyboard' || (ctx.keyboard && ctx.keyboard.length));
 
@@ -522,7 +522,7 @@ window.DictGames = (() => {
   const tops = it => new Set((it.c.sd || []).map(d => d.split(/[.\s]/)[0]));
 
   const kit = { esc, shuffle, hw, gloss, pool, pick, settings, segHTML, barHTML, wireBar, whichHTML, tooFew, fewTopics, finishHTML,
-    letterKit, listenBtn, record, practise, practised: () => practisedMap(), speakerHTML, inTopic, domainGroups, tops, CLASSES, say, sr, auto, autoplayHTML, focusIfKey,
+    letterKit, listenBtn, record, practise, practised: () => practisedMap(), speakerHTML, inTopic, topics, domainGroups, tops, CLASSES, say, sr, auto, autoplayHTML, focusIfKey,
     get ctx() { return ctx; } };
   return { register, view, myList, kit };
 })();

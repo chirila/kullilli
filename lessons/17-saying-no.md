@@ -50,7 +50,7 @@ The ending {-munhdhu} on a noun means ‘without’: that thing is missing from 
 ```ex 75/11
 nguthi-munhdhu nganyi
 meat-without   1sg.nom
-I am without meat.
+I am without meat, I don't have any meat.
 ```
 
 The speaker has no meat at the moment.

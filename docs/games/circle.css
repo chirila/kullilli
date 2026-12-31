@@ -11,7 +11,7 @@
   font: 500 .98rem/1.2 var(--ui-font); color: var(--ink); cursor: pointer; overflow-wrap: anywhere;
 }
 .opt.v { font: 700 1.05rem var(--v-font); color: var(--sea); }
-.opt:hover:not(:disabled) { border-color: var(--ochre); }
+.opt:hover:not(:disabled) { border-color: var(--orange); }
 .opt.right { background: #e7f5ea; border-color: #3d8a4f; color: #245c31; }
 .opt.wrong { background: #fbe9e7; border-color: #c0392b; color: #8e2a1f; }
 .opt:disabled { cursor: default; }

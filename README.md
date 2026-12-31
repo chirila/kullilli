@@ -138,15 +138,15 @@ WordNet isn't on the computer that runs the build, the existing file is kept.
 
 ## Look
 
-Colours come from the red dictionary logo (`KullilliDictionary/kullillidictionary.png`): a red header with a row of
-dots along the top (like the dotted line in that logo), and red-brown headings and Kullilli words. They are set at the
-top of `docs/style.css` (`--sea`, `--sea2`, `--link`, `--head1`, `--head2`, `--logo-red`).
+Colours and logos come from the Kullilli Ngulkana logo set and colour swatch (`KullilliDictionary/newlogos/`,
+2026-12-31): cream #FDF7ED (page), maroon #8A0206 (header, headings, Kullilli words, links), charcoal #383637 (text)
+and orange #D95B15 (borders, focus outlines, the row of dots along the top of the header). Small orange text, and
+white text on orange, use a darker shade of the orange (`--ochre: #b34a10`), because the swatch orange is too light
+for small text (3.6:1 on cream; 5:1 with the darker shade). They are set at the top of `docs/style.css`.
 
-The logo itself is now the black-and-white "kullilli ngulkana / learning kullilli" logo (`docs/icons/ngulkana-*.png`,
-cut from `kullilli ngulkana app store logo.png`). In the header it sits with the title "Kullilli Dictionary" on a
-light clay panel (`.brand-panel` in `docs/style.css`, `--clay: #ecc0ab`), so it shows up on the red; the panel
-covers only the logo and title, not the whole header. On phones the logo is 40 px and the title smaller, so the
-header is just the logo panel, the search box and the tabs.
+In the header, the gidgee pod on its cream circle sits next to the title "Kullilli Dictionary" in cream. On phones
+the logo is 40 px and the title smaller. The full colour logo ("kullilli ngulkana / learning kullilli") is on the
+About page, under "About us". The Lessons and Explore pages share the header.
 
 The word of the day (top of the Wordlist) folds away: tapping its heading line hides it down to one line ("Word of
 the day: wirlidhi · Show"), and the site remembers open or folded on the device (`details.wotd-box`, store key
@@ -154,13 +154,16 @@ the day: wirlidhi · Show"), and the site remembers open or folded on the device
 
 | File | Used for |
 |---|---|
-| `ngulkana-160.png` | header logo (shown at 80 px, 40 px on phones; round, see-through corners) |
-| `ngulkana-192.png`, `ngulkana-512.png` | browser tab, installed app (round, see-through corners) |
-| `ngulkana-180.png` | iPhone/iPad home screen (white square; iOS rounds the corners) |
-| `ngulkana-maskable-512.png` | Android home screen (logo inside the middle 80%, which Android crops to its own shape) |
+| `gidgee-160.png` | header logo: pod on the cream circle (shown at 80 px, 40 px on phones; see-through corners) |
+| `gidgee-192.png`, `gidgee-512.png` | browser tab, installed app: pod on the maroon circle (see-through corners) |
+| `gidgee-180.png` | iPhone/iPad home screen (maroon square; iOS rounds the corners) |
+| `gidgee-maskable-512.png` | Android home screen (pod inside the middle 80%, which Android crops to its own shape) |
+| `kullilli-ngulkana-logo.png` | the full colour logo on the About page (720 px wide, shown at 360) |
 
-They are named in `docs/index.html`, `docs/manifest.webmanifest` and `extra` in `build/build_lift.py` (offline
-list). The earlier red icons (`icon-*.png`, `apple-touch-icon.png`, `logo-144.png`) are no longer used.
+They are made from the files in `KullilliDictionary/newlogos/` and named in `docs/index.html`,
+`docs/explore/index.html`, `docs/lessons/index.html`, `docs/manifest.webmanifest` and `extra` in
+`build/build_lift.py` (offline list). The earlier icons (`ngulkana-*.png`, `icon-*.png`, `apple-touch-icon.png`,
+`logo-144.png`) are no longer used.
 
 ## Example sentences (`KullilliDictionary/data/lexicon/texts/`)
 

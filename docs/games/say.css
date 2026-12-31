@@ -1,6 +1,6 @@
 /* say it: listen, record, compare */
 .sy-privacy { margin: -4px 0 8px; }
-.sy-warn { border-left: 4px solid var(--ochre); padding: 6px 10px; background: var(--ochre-soft); color: var(--ink); border-radius: 6px; }
+.sy-warn { border-left: 4px solid var(--orange); padding: 6px 10px; background: var(--ochre-soft); color: var(--ink); border-radius: 6px; }
 .sy-word { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 6px 14px; margin: 4px 0 14px; }
 .sy-hw { font: 700 2rem/1.2 var(--v-font); color: var(--sea); }
 .sy-gl { font-size: 1.1rem; color: var(--muted); }
@@ -27,7 +27,7 @@
 .sy-rec:hover { background: #fff5f1; }
 .sy-rec.on { background: var(--logo-red); color: #fff; animation: sy-pulse 1s ease-in-out infinite alternate; }
 .sy-rec:disabled { border-color: var(--line); color: var(--faint); background: var(--paper); cursor: not-allowed; }
-@keyframes sy-pulse { from { box-shadow: 0 0 0 0 rgba(176, 53, 23, .45); } to { box-shadow: 0 0 0 8px rgba(176, 53, 23, 0); } }
+@keyframes sy-pulse { from { box-shadow: 0 0 0 0 rgba(217, 91, 21, .45); } to { box-shadow: 0 0 0 8px rgba(217, 91, 21, 0); } }
 .sy-time { min-height: 1.2em; font-variant-numeric: tabular-nums; color: var(--logo-red); font-weight: 600; font-size: .9rem; }
 
 .sy-cmp { display: flex; flex-direction: column; gap: 6px; width: 100%; }
@@ -37,7 +37,7 @@
 .sy-cbtn svg { width: 20px; height: 20px; flex: none; }
 .sy-cbtn .spk { fill: currentColor; }
 .sy-cbtn .wave { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; opacity: .55; }
-.sy-cbtn:hover:not(:disabled) { border-color: var(--ochre); color: var(--ochre); }
+.sy-cbtn:hover:not(:disabled) { border-color: var(--orange); color: var(--ochre); }
 .sy-cbtn.playing { background: var(--ochre); border-color: var(--ochre); color: #fff; }
 .sy-cbtn.playing .wave { opacity: 1; animation: pulse .7s ease-in-out infinite alternate; }
 .sy-cbtn:disabled { color: var(--faint); background: var(--paper); cursor: not-allowed; }
@@ -52,7 +52,7 @@
 .sy-add .v { color: var(--sea); font-weight: 700; }
 .sy-addgl { color: var(--muted); font-size: .9rem; }
 .sy-add::before { content: "+"; color: var(--ochre); font-weight: 700; }
-.sy-add[aria-pressed="true"] { background: var(--ochre-soft); border-color: var(--ochre); }
+.sy-add[aria-pressed="true"] { background: var(--ochre-soft); border-color: var(--orange); }
 .sy-add[aria-pressed="true"]::before { content: "✓"; }
 .sy-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 10px; }
 .sy-chips .empty { margin: 0; }

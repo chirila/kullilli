@@ -4,32 +4,33 @@
    The list below is written by build/build_lift.py: don't edit it by hand. */
 'use strict';
 // <assets>
-const VERSION = 'c583d144d9';
-const UPDATED = '2026-12-11';
+const VERSION = '5ab752656e';
+const UPDATED = '2026-12-31';
 const ASSETS = [
  "./",
  "manifest.webmanifest",
- "icons/ngulkana-180.png",
- "icons/ngulkana-192.png",
- "style.css?v=12ae3b4b",
- "games/games.css?v=28d08a2d",
- "games/circle.css?v=57fc8708",
+ "icons/gidgee-180.png",
+ "icons/gidgee-192.png",
+ "style.css?v=7e8c4285",
+ "games/games.css?v=66f8e3a8",
+ "games/circle.css?v=bed7bf99",
  "games/daily.css?v=10ea7dfc",
- "games/flashcards.css?v=02fd027e",
+ "games/flashcards.css?v=2e9c602d",
  "games/listen.css?v=2eac986f",
- "games/match.css?v=079ea437",
+ "games/match.css?v=c92ad918",
  "games/memory.css?v=3614d08d",
  "games/odd.css?v=63149542",
- "games/same.css?v=74feeec9",
- "games/say.css?v=9825890d",
- "games/sort.css?v=082132d3",
+ "games/same.css?v=cfb64b52",
+ "games/say.css?v=f1e8dd80",
+ "games/sort.css?v=a4aec4af",
  "games/unscramble.css?v=dfb878ef",
- "games/wordsearch.css?v=94767a94",
- "icons/ngulkana-160.png",
+ "games/wordsearch.css?v=9d563d68",
+ "icons/gidgee-160.png",
  "explore/",
  "explore/#/numbers",
  "explore/#/pairs",
  "explore/#/web",
+ "icons/kullilli-ngulkana-logo.png",
  "data/dictionary.js?v=bbe08d02",
  "search.js?v=7fc450b3",
  "render.js?v=78dbbc05",
@@ -50,7 +51,7 @@ const ASSETS = [
  "games/unscramble.js?v=769897e6",
  "games/wordsearch.js?v=0dd3cb0b",
  "app.js?v=983d5b96",
- "icons/ngulkana-512.png",
+ "icons/gidgee-512.png",
  "data/suggest.js?v=bbc755e2"
 ];
 // </assets>

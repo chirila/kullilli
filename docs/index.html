@@ -2,39 +2,40 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="site-updated" content="2026-11-08">
+<meta name="site-updated" content="2026-12-31">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#7e2612">
+<meta name="theme-color" content="#8A0206">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="icons/ngulkana-180.png">
-<link rel="icon" type="image/png" sizes="192x192" href="icons/ngulkana-192.png">
+<link rel="apple-touch-icon" href="icons/gidgee-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/gidgee-192.png">
 <title>Kullilli Dictionary</title>
 <meta name="description" content="Kullilli–English dictionary with recordings: browse by letter, search Kullilli or English, and read full entries with examples.">
 <!-- keep out of search engines and AI crawlers (see the notice in the footer) -->
 <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
 <meta name="robots" content="noai, noimageai">
 <meta name="tdm-reservation" content="1">
-<link rel="stylesheet" href="style.css?v=12ae3b4b">
+<link rel="stylesheet" href="style.css?v=7e8c4285">
 <!-- game styles: written by build/build_lift.py from docs/games/*.css -->
-<link rel="stylesheet" href="games/games.css?v=28d08a2d">
-<link rel="stylesheet" href="games/circle.css?v=57fc8708">
+<link rel="stylesheet" href="games/games.css?v=66f8e3a8">
+<link rel="stylesheet" href="games/circle.css?v=bed7bf99">
 <link rel="stylesheet" href="games/daily.css?v=10ea7dfc">
-<link rel="stylesheet" href="games/flashcards.css?v=02fd027e">
+<link rel="stylesheet" href="games/flashcards.css?v=2e9c602d">
 <link rel="stylesheet" href="games/listen.css?v=2eac986f">
-<link rel="stylesheet" href="games/match.css?v=079ea437">
+<link rel="stylesheet" href="games/match.css?v=c92ad918">
 <link rel="stylesheet" href="games/memory.css?v=3614d08d">
 <link rel="stylesheet" href="games/odd.css?v=63149542">
-<link rel="stylesheet" href="games/same.css?v=74feeec9">
-<link rel="stylesheet" href="games/sort.css?v=082132d3">
+<link rel="stylesheet" href="games/same.css?v=cfb64b52">
+<link rel="stylesheet" href="games/say.css?v=f1e8dd80">
+<link rel="stylesheet" href="games/sort.css?v=a4aec4af">
 <link rel="stylesheet" href="games/unscramble.css?v=dfb878ef">
-<link rel="stylesheet" href="games/wordsearch.css?v=94767a94">
+<link rel="stylesheet" href="games/wordsearch.css?v=9d563d68">
 <!-- /game styles -->
 </head>
 <body>
 <header class="site-header">
   <div class="wrap head-row">
     <a class="brand brand-panel" href="#/letter/a">
-      <img class="brand-logo" src="icons/ngulkana-160.png" width="80" height="80" alt="">
+      <img class="brand-logo" src="icons/gidgee-160.png" width="80" height="80" alt="">
       <span class="brand-title">Kullilli Dictionary</span>
     </a>
     <form class="search" role="search" onsubmit="return false">
@@ -162,6 +163,18 @@
     <h3>Abbreviations</h3>
     <dl class="abbr-list" data-abbr-list></dl>
 
+    <h3>Exploring the dictionary</h3>
+    <p>The <a href="explore/">explore pages</a> are for curiosity rather than learning:</p>
+    <ul>
+      <li><a href="explore/#/numbers">The dictionary in numbers</a>: kinds of words, topics, word length, and how
+        common each sound is.</li>
+      <li><a href="explore/#/pairs">Sound pairs</a>: minimal pairs, words that differ in just one sound (like English
+        <em>pin</em> and <em>bin</em>), as a network and as a table of sounds.</li>
+      <li><a href="explore/#/web">Word web</a>: choose a word and see the words related to it, through the
+        dictionary's own links, related English meanings, and topics.</li>
+    </ul>
+    <p>The explore pages need an internet connection.</p>
+
     <h3>Feedback</h3>
     <p>Found a problem, have an idea for a new activity, or know something about a word or its meaning?
        <a href="#/feedback">Send feedback</a>. Every entry also has a “Comment on this word” link at the bottom.</p>
@@ -171,6 +184,7 @@
        Holmer (<em>hol88</em>), Tindale (<em>tin57</em>), and McDonald and Wurm.</p>
 
 <h3>About us</h3>
+<p><img class="about-logo" src="icons/kullilli-ngulkana-logo.png" width="360" height="225" alt="Kullilli Ngulkana: learning Kullilli"></p>
 <p>See the <a href="https://kullillingulkana.wordpress.com/about/">Kullilli Ngulkana</a> site for more information.
 
 
@@ -195,7 +209,7 @@
 <script src="search.js?v=7fc450b3"></script>
 <script src="render.js?v=78dbbc05"></script>
 <!-- game scripts: written by build/build_lift.py from docs/games/*.js -->
-<script src="games/core.js?v=b3482ac1"></script>
+<script src="games/core.js?v=b9950b9e"></script>
 <script src="games/circle.js?v=6df7b98c"></script>
 <script src="games/daily.js?v=6bc87705"></script>
 <script src="games/flashcards.js?v=a8e2e2ef"></script>
@@ -206,6 +220,7 @@
 <script src="games/memory.js?v=e519f82d"></script>
 <script src="games/odd.js?v=a835c50e"></script>
 <script src="games/same.js?v=74f6b011"></script>
+<script src="games/say.js?v=3257396c"></script>
 <script src="games/sort.js?v=23651f6b"></script>
 <script src="games/spell.js?v=75562ba2"></script>
 <script src="games/unscramble.js?v=769897e6"></script>

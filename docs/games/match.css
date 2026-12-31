@@ -7,7 +7,7 @@
   font: 500 1rem var(--ui-font); color: var(--ink); cursor: grab; text-align: center; box-shadow: var(--shadow);
 }
 .mitem.k { font: 700 1.1rem var(--v-font); color: var(--sea); }
-.mitem.sel { border-color: var(--ochre); box-shadow: 0 0 0 3px var(--ochre-soft); }
+.mitem.sel { border-color: var(--orange); box-shadow: 0 0 0 3px var(--ochre-soft); }
 .mitem.over { border-color: var(--sea2); background: #eef5fa; }
 .mitem.lifted { opacity: .35; }
 .mitem.done { background: #f3faf4; border-color: #3d8a4f; color: #2c6b3a; cursor: default; box-shadow: none; }

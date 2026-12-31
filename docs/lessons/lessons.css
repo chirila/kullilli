@@ -21,7 +21,7 @@
   background: var(--paper); color: var(--muted); cursor: pointer;
 }
 .save svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
-.save:hover { border-color: var(--ochre); color: var(--ochre); }
+.save:hover { border-color: var(--orange); color: var(--ochre); }
 .save[aria-pressed="true"] { background: var(--ochre); border-color: var(--ochre); color: #fff; }
 .save[aria-pressed="true"] svg { fill: currentColor; }
 .save:focus-visible, .pill:focus-visible, summary:focus-visible { outline: 3px solid var(--sea2); outline-offset: 2px; }
@@ -35,7 +35,7 @@
   display: inline-flex; align-items: center; gap: 8px; padding: 6px 8px 6px 14px; border-radius: 999px;
   background: var(--paper); border: 1px solid var(--line); color: var(--sea); font-weight: 600; text-decoration: none;
 }
-.pill:hover { border-color: var(--ochre); }
+.pill:hover { border-color: var(--orange); }
 .pill .count { background: var(--ochre); color: #fff; border-radius: 999px; padding: 0 9px; font-size: .85rem; }
 
 /* ---------- contents ---------- */
@@ -66,7 +66,7 @@
 .lesson-body p { margin: 12px 0; }
 .lesson-body ul { padding-left: 1.3em; }
 .lesson-body li { margin-bottom: 6px; }
-.note { border-left: 4px solid var(--ochre); background: var(--ochre-soft); border-radius: 0 8px 8px 0; padding: 2px 14px; margin: 14px 0; font-size: .96rem; }
+.note { border-left: 4px solid var(--orange); background: var(--ochre-soft); border-radius: 0 8px 8px 0; padding: 2px 14px; margin: 14px 0; font-size: .96rem; }
 
 /* tables */
 .tbl { overflow-x: auto; margin: 14px 0; }
@@ -106,7 +106,7 @@
 .pager { max-width: 760px; display: flex; justify-content: space-between; gap: 12px; margin: 16px 0 0; }
 .pager a { flex: 0 1 48%; display: block; background: var(--paper); border: 1px solid var(--line); border-radius: 10px;
   padding: 10px 14px; text-decoration: none; color: var(--ink); }
-.pager a:hover { border-color: var(--ochre); }
+.pager a:hover { border-color: var(--orange); }
 .pager a[rel="next"] { text-align: right; margin-left: auto; }
 .pager .dir { display: block; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--ochre); font-weight: 600; }
 .pager .ln { color: var(--faint); margin-right: 4px; }

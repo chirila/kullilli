@@ -138,15 +138,15 @@ WordNet isn't on the computer that runs the build, the existing file is kept.
 
 ## Look
 
-Colours come from the red dictionary logo (`KullilliDictionary/kullillidictionary.png`): a red header with a row of
-dots along the top (like the dotted line in that logo), and red-brown headings and Kullilli words. They are set at the
-top of `docs/style.css` (`--sea`, `--sea2`, `--link`, `--head1`, `--head2`, `--logo-red`).
+Colours and logos come from the Kullilli Ngulkana logo set and colour swatch (`KullilliDictionary/newlogos/`,
+2026-12-31): cream #FDF7ED (page), maroon #8A0206 (header, headings, Kullilli words, links), charcoal #383637 (text)
+and orange #D95B15 (borders, focus outlines, the row of dots along the top of the header). Small orange text, and
+white text on orange, use a darker shade of the orange (`--ochre: #b34a10`), because the swatch orange is too light
+for small text (3.6:1 on cream; 5:1 with the darker shade). They are set at the top of `docs/style.css`.
 
-The logo itself is now the black-and-white "kullilli ngulkana / learning kullilli" logo (`docs/icons/ngulkana-*.png`,
-cut from `kullilli ngulkana app store logo.png`). In the header it sits with the title "Kullilli Dictionary" on a
-light clay panel (`.brand-panel` in `docs/style.css`, `--clay: #ecc0ab`), so it shows up on the red; the panel
-covers only the logo and title, not the whole header. On phones the logo is 40 px and the title smaller, so the
-header is just the logo panel, the search box and the tabs.
+In the header, the gidgee pod on its cream circle sits next to the title "Kullilli Dictionary" in cream. On phones
+the logo is 40 px and the title smaller. The full colour logo ("kullilli ngulkana / learning kullilli") is on the
+About page, under "About us". The Lessons and Explore pages share the header.
 
 The word of the day (top of the Wordlist) folds away: tapping its heading line hides it down to one line ("Word of
 the day: wirlidhi · Show"), and the site remembers open or folded on the device (`details.wotd-box`, store key
@@ -154,13 +154,16 @@ the day: wirlidhi · Show"), and the site remembers open or folded on the device
 
 | File | Used for |
 |---|---|
-| `ngulkana-160.png` | header logo (shown at 80 px, 40 px on phones; round, see-through corners) |
-| `ngulkana-192.png`, `ngulkana-512.png` | browser tab, installed app (round, see-through corners) |
-| `ngulkana-180.png` | iPhone/iPad home screen (white square; iOS rounds the corners) |
-| `ngulkana-maskable-512.png` | Android home screen (logo inside the middle 80%, which Android crops to its own shape) |
+| `gidgee-160.png` | header logo: pod on the cream circle (shown at 80 px, 40 px on phones; see-through corners) |
+| `gidgee-192.png`, `gidgee-512.png` | browser tab, installed app: pod on the maroon circle (see-through corners) |
+| `gidgee-180.png` | iPhone/iPad home screen (maroon square; iOS rounds the corners) |
+| `gidgee-maskable-512.png` | Android home screen (pod inside the middle 80%, which Android crops to its own shape) |
+| `kullilli-ngulkana-logo.png` | the full colour logo on the About page (720 px wide, shown at 360) |
 
-They are named in `docs/index.html`, `docs/manifest.webmanifest` and `extra` in `build/build_lift.py` (offline
-list). The earlier red icons (`icon-*.png`, `apple-touch-icon.png`, `logo-144.png`) are no longer used.
+They are made from the files in `KullilliDictionary/newlogos/` and named in `docs/index.html`,
+`docs/explore/index.html`, `docs/lessons/index.html`, `docs/manifest.webmanifest` and `extra` in
+`build/build_lift.py` (offline list). The earlier icons (`ngulkana-*.png`, `icon-*.png`, `apple-touch-icon.png`,
+`logo-144.png`) are no longer used.
 
 ## Example sentences (`KullilliDictionary/data/lexicon/texts/`)
 
@@ -168,9 +171,13 @@ list). The earlier red icons (`icon-*.png`, `apple-touch-icon.png`, `logo-144.pn
   `Kullilli sentences.docx`): words, morphemes with their glosses, categories and FLEx entry line,
   and the translation. Notes and Word comments become linguist notes, which are hidden on the site
   until someone ticks "Show linguist notes and questions" in an entry.
-- Each morpheme is linked to its dictionary entry. The sentence gloss decides between entries with
-  the same spelling, and FLEx homograph numbers only break ties. A spelling with rr/r or
-  long-vowel differences is tried if the exact one has no matching gloss.
+- Each morpheme's link to its dictionary entry is stored in the sentence files, where the dictionary
+  editor can check and change it. Until 2026-11-08 the build worked the links out itself: the
+  sentence gloss decides between entries with the same spelling, FLEx homograph numbers only break
+  ties, and a spelling with rr/r or long-vowel differences is tried if the exact one has no matching
+  gloss. Those results were stored then, marked as not yet checked. The build still uses these rules
+  for one job: listing the entries a morpheme without a link might belong to, in
+  `review/unlinked_morphemes.tsv`.
 - Each entry shows the sentences that use it. LIFT examples that are one of these sentences appear in
   interlinear form under their meaning. The rest appear under "More examples": 3 shown, the rest behind
   "Show more", shortest first.
@@ -184,7 +191,7 @@ are in `core.js` and `games.css`: the word picker, topics, the settings bar, the
 and keyboard, and tricky words. The build writes the links to every file in `docs/games/` into `index.html`,
 so **to remove a game, delete its files and rebuild**; to add one, add its files (it calls
 `DictGames.register({ id, group, order, title, desc, run })`) and rebuild. `group` puts it in a section of the
-Learn page: Every day, Words and meanings, Listening, Spelling.
+Learn page: Every day, Words and meanings, Listening, Speaking, Spelling.
 
 All games work with a mouse, a keyboard, a touch screen or a screen reader:
 
@@ -251,6 +258,19 @@ All games work with a mouse, a keyboard, a touch screen or a screen reader:
   never two spellings of one word). Practise one kind of difference: vowels; b/p, d/t, g/k…; r/rr; d/rd, n/rn…;
   d/dh, n/nh…; d/dy, n/ny… Afterwards both words are shown, with the letters that differ, and can be replayed.
   This assumes the recordings make these contrasts consistently.
+
+**Speaking**
+- **Say it** (`say`): pronunciation practice. For each word: 1 *Listen* (the dictionary recording), 2 *Say it*
+  (Record / Stop, with the browser's microphone; stops by itself after 10 seconds), 3 *Compare*: Dictionary, You,
+  or Both (the dictionary recording, a half-second pause, then the reader's). With "Play sounds automatically" on,
+  the word plays when it comes up and Both plays as soon as recording stops. Words: *Random words* (10 from all
+  words with recordings, or one topic; no affixes, variants or sub-entries), *My study list* (10 of its words with
+  recordings), or *Words I choose*: a search box (the site's own search, English or Kullilli; only words with
+  recordings listed) to collect words, kept as `g.saywords`, practised in the order chosen. Settings `g.saysrc`,
+  `g.saytopic`. **Recordings never leave the browser**: they are held in memory only, thrown away when the next word
+  comes up or the reader leaves the page, and the microphone is switched on only while recording. Recording needs
+  https (or localhost) and a browser with MediaRecorder; without it the page says so and the rest still works.
+  Finishing a round marks the words as practised; nothing goes on the tricky list (there is no right or wrong).
 
 **Spelling** (these use the alphabet in `KullilliDictionary/data/lexicon/settings.json`; ng, dh, rr … are one letter)
 - **Unscramble** (`unscramble`): tap shuffled letter tiles into order; clue is the meaning or the recording.
@@ -383,6 +403,66 @@ backup on My lists includes them. The lesson files aren't in the offline list in
 need a connection. Notes on what was changed from the grammar, and questions about it:
 `KullilliDictionary/review/lessons_review.md`.
 
+## Explore pages (`build/build_explore.py` → `docs/explore/`)
+
+Pages for curiosity rather than learning, at `/explore/` on the site, linked from the About page
+("Exploring the dictionary", one link per tab). Three tabs:
+
+- **In numbers** (`#/numbers`): the dictionary counted. It shows entries, recordings, entries with examples,
+  example sentences and topics, then:
+  - kinds of word;
+  - topics, each opening into its smaller topics, with links to the dictionary's topic pages;
+  - word length in sounds;
+  - how common each sound is, overall and at the start of a word.
+- **Sound pairs** (`#/pairs`, `#/pairs/<word>`): minimal pairs, meaning two headwords that differ in one sound.
+  Digraphs like `dh`, `ng` and `rr` count as one sound (the alphabet in `settings.json`). Affixes, phrases and
+  variants of each other are left out. The page has two views:
+  - first, a network of all the pairs, with drag, pinch and ±/Whole network buttons. Choosing a word lists
+    its pairs;
+  - then a grid of which sounds make the difference: choose a square to list its pairs, with recordings
+    (they are picked out in the network too).
+  
+  The pairs come from the spellings, so g/k, b/p, d/t or r/rr pairs may be spelling differences.
+- **Word web** (`#/web/<entry id>`, `#/web/topic/<code>`): choose a word (Kullilli or English) and see the
+  related words around it. Choosing a word or topic in the web moves to it, and the list beside the web gives
+  every link. The links come in four kinds, each of which can be switched off:
+  - **In the dictionary** (blue): the entries' own See also / Used in / Made from / Minimal pair links and
+    variants.
+  - **Same or opposite meaning** (orange, opposite dashed): the same English gloss, or glosses in one WordNet
+    sense; WordNet antonyms.
+  - **Kinds and parts** (green): broader/narrower meanings, with the arrow pointing to the broader one. This
+    uses the nearest broader WordNet sense that another entry is glossed with, up to 3 steps up (emu → bird).
+    Part/whole links are dotted (hand → finger).
+  - **Topics** (grey): the entry's topics. A topic's web shows its words, its smaller topics and the topic
+    above it.
+
+  WordNet links are made only for nouns, verbs, adjectives and adverbs. They use each gloss's commonest
+  senses in the word's own part of speech: two for nouns, adjectives and adverbs, one for verbs (their second
+  senses mostly added "a kind of move"). WordNet joins English meanings, so a link can be wrong where an
+  English word has several meanings. The page says so.
+
+  The web is sized to the screen: it shows up to 24 words around the centre, fewer on a phone (the list has
+  them all).
+
+The figures, pairs and links are worked out by the build, not in the browser. After rebuilding the
+dictionary, run:
+
+    python3 build/build_explore.py
+
+What the build does:
+- It reads `docs/data/dictionary.js` and WordNet (`../Wordnet_dict`), and writes
+  `docs/explore/explore-data.js`.
+- It stamps the `?v=` fingerprints in `docs/explore/index.html`.
+- It needs `networkx` (and `scipy`) for the network layout. These are the only extra packages the builds use.
+
+How the page works:
+- It loads the dictionary's own `data/dictionary.js` and `style.css` (same fingerprints, so they come from
+  the browser's saved copy).
+- Its own files are `explore.js` and `explore.css`.
+- It isn't in the offline list in `sw.js`, so it needs a connection.
+- The web's three link colours (`--rel-*` in `explore.css`) were checked for colour-blind readers on the
+  paper colour, and the line styles and the list carry the same information.
+
 ## Files
 
 | File | What it does |
@@ -402,3 +482,5 @@ need a connection. Notes on what was changed from the grammar, and questions abo
 | `lessons/*.md` | the lesson texts, one file per unit (format in `lessons/README.md`) |
 | `build/build_lessons.py` | lesson texts → `docs/lessons/lessons-data.js` |
 | `docs/lessons/` | the lessons page: `index.html`, `lessons.js` (contents, lessons, save for later), `lessons.css` |
+| `build/build_explore.py` | figures, minimal pairs (with network layout) and word links → `docs/explore/explore-data.js` |
+| `docs/explore/` | the explore pages: `index.html`, `explore.js` (In numbers, Sound pairs, Word web), `explore.css` |

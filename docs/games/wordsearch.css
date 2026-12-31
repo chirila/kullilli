@@ -4,7 +4,7 @@
   user-select: none; -webkit-user-select: none; }
 .ws-cell { -webkit-tap-highlight-color: transparent; aspect-ratio: 1; padding: 0; border: 1px solid var(--ctl-line); border-radius: 6px;
   background: var(--paper); font: 700 1.05rem var(--v-font); color: var(--ink); cursor: pointer; text-transform: lowercase; }
-.ws-cell.sel { background: var(--ochre-soft); border-color: var(--ochre); }
+.ws-cell.sel { background: var(--ochre-soft); border-color: var(--orange); }
 .ws-cell.start { box-shadow: 0 0 0 2px var(--ochre) inset; }
 .ws-cell.f0, .ws-list .f0 { background: #d8ebf5; } .ws-cell.f1, .ws-list .f1 { background: #e3f1dc; }
 .ws-cell.f2, .ws-list .f2 { background: #f7e1d3; } .ws-cell.f3, .ws-list .f3 { background: #ece0f3; }
